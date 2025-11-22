@@ -1,0 +1,347 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #c6a664;
+    color: #fff;
+}
+
+/* Enlaces y listas */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul,
+ol,
+li {
+    list-style-type: none;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #94131c;
+    padding: 20px;
+}
+
+.logo {
+    height: 80px;
+}
+
+.buscador input {
+    padding: 8px 30px;
+    border: 1px solid #94131c;
+}
+
+.buscador button,
+button {
+    padding: 8px 16px;
+    border: 1px solid #94131c;
+    background-color: #94131c;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+button:hover,
+.buscador button:hover {
+    background-color: #fff;
+    color: #94131c;
+}
+
+.user-nav {
+    display: flex;
+    gap: 20px;
+}
+
+/* Main */
+main {
+    background-color: #c6a664;
+    padding: 20px 0;
+    flex-wrap: wrap;
+}
+
+/* Productos */
+.section-products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    width: 25%;
+    margin: 10px;
+    box-shadow: 10px 12px 11px -1px rgba(148, 19, 28, 0.7);
+}
+
+.producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+}
+
+.producto h2 {
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    color: #333;
+}
+
+.descripcion {
+    font-size: 0.85rem;
+    color: #666;
+    min-height: 50px;
+}
+
+.precio {
+    margin-top: 0.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 0.5rem;
+}
+
+.precio .valor {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2b2b2b;
+}
+
+.precio .descuento {
+    font-size: 0.85rem;
+    color: #d32f2f;
+    background: #ffe5e5;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.btn-add {
+    display: inline-block;
+    background-color: #94131c;
+    /* tu color bordó */
+    color: #fff;
+    margin-top: 5px;
+    padding: 5px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-add:hover {
+    background-color: #b71c2e;
+}
+
+
+/* Sección comentarios */
+.section-comments {
+    padding: 20px;
+}
+
+/* Formularios */
+.formulario {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #94131c;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+}
+
+.formulario fieldset {
+    border: none;
+    margin-bottom: 20px;
+}
+
+.formulario legend {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.formulario div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.formulario label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    padding: 10px 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    background-color: rgba(255, 255, 255, 0.25);
+    outline: 2px solid #fff;
+}
+
+.formulario section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.formulario button {
+    flex: 1;
+    margin: 0 5px;
+    padding: 12px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #94131c;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #f1f1f1;
+    transform: translateY(-2px);
+}
+
+.formulario button[type="reset"] {
+    background-color: #ddd;
+}
+
+.formulario button[type="reset"]:hover {
+    background-color: #ccc;
+}
+
+/* Opciones select en bordó */
+.formulario select option {
+    background-color: #94131c;
+    color: #fff;
+}
+
+.formulario select option[value="consulta"],
+.formulario select option[value="soporte"],
+.formulario select option[value="otros"] {
+    color: #94131c;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #94131c;
+    padding: 0 20px;
+}
+
+.banner {
+    background-image: url('../img/banner.jpg');
+    background-size: contain;
+    height: 250px;
+}
+
+/* --- Sección de reseñas --- */
+.section-reviews {
+    display: flex;                  /* Activa el modo flexbox para alinear los artículos */
+    justify-content: center;        /* Centra las reseñas horizontalmente */
+    flex-wrap: wrap;                /* Permite que las reseñas bajen en nuevas filas si no entran en pantalla */
+    padding: 20px;                  /* Espaciado general interno */
+    gap: 15px;                      /* Espacio entre cada reseña */
+}
+
+.review {
+    background-color: #fff;         /* Fondo blanco para contrastar con el fondo general */
+    color: #94131c;                 /* Texto en color bordó */
+    padding: 15px;                  /* Espacio interno del recuadro */
+    text-align: left;               /* Alinea el texto al margen izquierdo */
+    border-radius: 12px;            /* Bordes redondeados */
+    width: 25%;                     /* Cada reseña ocupa 25% del ancho total */
+    min-width: 250px;               /* Evita que las cajas sean demasiado angostas en pantallas pequeñas */
+    box-shadow: 10px 12px 11px -1px rgba(148, 19, 28, 0.7); /* Sombra bordó */
+    transition: transform 0.2s;     /* Efecto suave al pasar el mouse */
+}
+
+.review h2 {
+    font-size: 1rem;               
+    margin-bottom: 5px;
+}
+
+.review p {
+    font-size: 0.9rem;              
+    margin-bottom: 10px;
+}
+
+.review h3 {
+    font-size: 0.8rem;             
+    color: #555;                    
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .user-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        gap: 10px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .formulario {
+        padding: 20px;
+    }
+
+    .formulario section {
+        flex-direction: column;
+    }
+
+    .formulario button {
+        margin: 8px 0;
+    }
+
+    .section-products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .producto {
+        width: 80%;
+    }
+}
